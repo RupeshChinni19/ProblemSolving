@@ -30,4 +30,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2301-match-substring-after-replacement) |
+## Enumeration
+|  |
+| ------- |
+| [1291-sequential-digits](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1291-sequential-digits) |
 <!---LeetCode Topics End-->
