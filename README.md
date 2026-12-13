@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/RupeshChinni19/ProblemSolving/tree/master/0628-maximum-product-of-three-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1331-rank-transform-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2029-stone-game-ix](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2029-stone-game-ix) |
 | [2256-minimum-average-difference](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2301-match-substring-after-replacement) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0628-maximum-product-of-three-numbers](https://github.com/RupeshChinni19/ProblemSolving/tree/master/0628-maximum-product-of-three-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2029-stone-game-ix](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2029-stone-game-ix) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [2029-stone-game-ix](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2029-stone-game-ix) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Stack
 |  |
@@ -125,4 +128,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+## Minimax
+|  |
+| ------- |
+| [2029-stone-game-ix](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2029-stone-game-ix) |
+## Counting
+|  |
+| ------- |
+| [2029-stone-game-ix](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2029-stone-game-ix) |
+## Game Theory
+|  |
+| ------- |
+| [2029-stone-game-ix](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2029-stone-game-ix) |
+## Nim Game
+|  |
+| ------- |
+| [2029-stone-game-ix](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2029-stone-game-ix) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [2029-stone-game-ix](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2029-stone-game-ix) |
 <!---LeetCode Topics End-->
