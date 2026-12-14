@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1331-rank-transform-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2029-stone-game-ix) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2301-match-substring-after-replacement) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Two Pointers
 |  |
