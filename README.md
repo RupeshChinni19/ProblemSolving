@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Prefix Sum
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Number Theory
 |  |
