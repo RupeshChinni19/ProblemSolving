@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1844-replace-all-digits-with-characters](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1844-replace-all-digits-with-characters) |
 | [2301-match-substring-after-replacement](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2301-match-substring-after-replacement) |
+| [2409-count-days-spent-together](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2409-count-days-spent-together) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3983-subsequence-after-one-replacement](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3983-subsequence-after-one-replacement) |
 ## String Matching
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/RupeshChinni19/ProblemSolving/tree/master/0628-maximum-product-of-three-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2029-stone-game-ix) |
+| [2409-count-days-spent-together](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2409-count-days-spent-together) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3514-number-of-unique-xor-triplets-ii) |
