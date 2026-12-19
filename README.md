@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/RupeshChinni19/ProblemSolving/tree/master/0628-maximum-product-of-three-numbers) |
 | [1260-shift-2d-grid](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1260-shift-2d-grid) |
 | [1331-rank-transform-of-an-array](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1331-rank-transform-of-an-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2029-stone-game-ix) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1844-replace-all-digits-with-characters](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2301-match-substring-after-replacement](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2409-count-days-spent-together) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3499-maximize-active-section-with-trade-i) |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3983-subsequence-after-one-replacement](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
