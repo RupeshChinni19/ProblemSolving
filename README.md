@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1992-find-all-groups-of-farmland](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2029-stone-game-ix) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2104-sum-of-subarray-ranges](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2301-match-substring-after-replacement) |
@@ -171,10 +172,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [2104-sum-of-subarray-ranges](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2104-sum-of-subarray-ranges) |
 ## Minimax
 |  |
 | ------- |
