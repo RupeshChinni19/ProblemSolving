@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2262-total-appeal-of-a-string](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2409-count-days-spent-together) |
+| [3498-reverse-degree-of-a-string](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3498-reverse-degree-of-a-string) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3983-subsequence-after-one-replacement) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1260-shift-2d-grid](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1260-shift-2d-grid) |
 | [2295-replace-elements-in-an-array](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2295-replace-elements-in-an-array) |
+| [3498-reverse-degree-of-a-string](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3498-reverse-degree-of-a-string) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Binary Search
 |  |
