@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3524-find-x-value-of-array-i](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3524-find-x-value-of-array-i) |
 | [3693-climbing-stairs-ii](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3693-climbing-stairs-ii) |
+| [3718-smallest-missing-multiple-of-k](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3842-toggle-light-bulbs) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3718-smallest-missing-multiple-of-k](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3842-toggle-light-bulbs](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
