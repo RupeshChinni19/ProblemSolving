@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/RupeshChinni19/ProblemSolving/tree/master/0032-longest-valid-parentheses) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1844-replace-all-digits-with-characters) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/RupeshChinni19/ProblemSolving/tree/master/0032-longest-valid-parentheses) |
 | [1510-stone-game-iv](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1510-stone-game-iv) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -221,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/RupeshChinni19/ProblemSolving/tree/master/0032-longest-valid-parentheses) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [2104-sum-of-subarray-ranges](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2104-sum-of-subarray-ranges) |
@@ -274,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bracket Sequences
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/RupeshChinni19/ProblemSolving/tree/master/0032-longest-valid-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 ## Heap (Priority Queue)
 |  |
