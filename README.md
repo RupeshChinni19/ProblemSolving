@@ -38,11 +38,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Prefix Sum
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2256-minimum-average-difference) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
