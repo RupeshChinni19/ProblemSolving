@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/RupeshChinni19/ProblemSolving/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -328,4 +329,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3517-smallest-palindromic-rearrangement-i) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/RupeshChinni19/ProblemSolving/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
