@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3471-find-the-largest-almost-missing-integer) |
+| [3483-unique-3-digit-even-numbers](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3483-unique-3-digit-even-numbers) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3514-number-of-unique-xor-triplets-ii) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/RupeshChinni19/ProblemSolving/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3471-find-the-largest-almost-missing-integer) |
+| [3483-unique-3-digit-even-numbers](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3483-unique-3-digit-even-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
@@ -121,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1291-sequential-digits](https://github.com/RupeshChinni19/ProblemSolving/tree/master/1291-sequential-digits) |
+| [3483-unique-3-digit-even-numbers](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3483-unique-3-digit-even-numbers) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
@@ -341,4 +344,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/RupeshChinni19/ProblemSolving/tree/master/0278-first-bad-version) |
+## Recursion
+|  |
+| ------- |
+| [3483-unique-3-digit-even-numbers](https://github.com/RupeshChinni19/ProblemSolving/tree/master/3483-unique-3-digit-even-numbers) |
 <!---LeetCode Topics End-->
